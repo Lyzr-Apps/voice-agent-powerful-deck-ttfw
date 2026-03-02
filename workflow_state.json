@@ -1,0 +1,12 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a53dfea7fbf6e11e247c94",
+      "agent_name": "Voice Assistant Agent",
+      "agent_type": "voice",
+      "voice_config": true,
+      "provider_id": "openai",
+      "model": "gpt-4.1"
+    }
+  ]
+}

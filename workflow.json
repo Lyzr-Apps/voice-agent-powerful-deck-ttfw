@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Voice Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "voice_assistant_agent",
+      "type": "Agent",
+      "label": "Voice Assistant Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a53dfea7fbf6e11e247c94",
+      "agent_name": "Voice Assistant Agent",
+      "agent_type": "voice",
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Voice Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "voice_assistant_agent"
+    },
+    {
+      "source": "voice_assistant_agent",
+      "target": "output_node"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Assistant Agent",
+  "agent_id": "69a53dfea7fbf6e11e247c94",
+  "description": "A conversational voice agent that listens to user speech, understands intent, and responds naturally via voice. Handles general Q&A, casual conversation, and informational queries.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
